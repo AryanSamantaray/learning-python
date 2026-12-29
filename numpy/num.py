@@ -14,4 +14,3 @@ print(a.itemsize)
 print(a.size*a.itemsize)
 #that is equal to nbytes
 print(a.nbytes)
-
